@@ -1,0 +1,25 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:HIN_PE_PORTAL.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:views="clr-namespace:HIN_PE_PORTAL.Views"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="HIN_PE_PORTAL.Views.MainWindow"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="HIN_PE_PORTAL"
+		x:DataType="vm:MainWindowViewModel">
+
+	<Window.DataTemplates>
+		<DataTemplate DataType="{x:Type vm:MainViewModel}">
+			<views:MainView />
+		</DataTemplate>
+		<DataTemplate DataType="{x:Type vm:AboutHINPEViewModel}">
+			<views:AboutHINPEView />
+		</DataTemplate>
+	</Window.DataTemplates>
+
+	<ContentControl Content="{Binding CurrentViewModel}"
+                    HorizontalContentAlignment="Stretch"
+                    VerticalContentAlignment="Stretch"/>
+</Window>

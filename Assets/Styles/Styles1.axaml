@@ -1,0 +1,33 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Design.PreviewWith>
+    <Border Padding="20">
+      <!-- Add Controls for Previewer Here -->
+		<StackPanel Classes="view">
+			<TextBlock Classes="h1">H1 Text Block</TextBlock>
+			<TextBlock Classes="h2">H2 Text Block</TextBlock>
+			<TextBlock Classes="h3">H3 Text Block</TextBlock>
+			<Button>Test</Button>
+		</StackPanel>
+	</Border>
+  </Design.PreviewWith>
+
+  <!-- Add Styles Here -->
+	<Style Selector="TextBlock.h1">
+		<Setter Property="FontSize" Value="24"/>
+	</Style>
+	<Style Selector="TextBlock.h2">
+		<Setter Property="FontSize" Value="18"/>
+	</Style>
+	<Style Selector="TextBlock.h3">
+		<Setter Property="FontSize" Value="16"/>
+	</Style>
+	<Style Selector="StackPanel.view">
+		<Setter Property="HorizontalAlignment" Value="Left" />
+		<Setter Property="VerticalAlignment" Value="Center" />
+		<Setter Property="Margin" Value="10" />
+	</Style>
+	<Style Selector="Button">
+		
+	</Style>
+</Styles>
