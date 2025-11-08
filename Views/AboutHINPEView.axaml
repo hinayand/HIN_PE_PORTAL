@@ -5,21 +5,21 @@
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
              x:Class="HIN_PE_PORTAL.Views.AboutHINPEView"
              xmlns:vm="clr-namespace:HIN_PE_PORTAL.ViewModels"
-			 x:DataType="vm:AboutHINPEViewModel">
-	
-	<StackPanel Classes="view">
-		<TextBlock Classes="h1">
-			About HIN PE
-		</TextBlock>
+             x:DataType="vm:AboutHINPEViewModel">
+    
+    <StackPanel Classes="view">
+        <TextBlock Classes="h1">
+            About HIN PE
+        </TextBlock>
 
-		<TextBlock>
-			作者：hinayand
-			<LineBreak />
-			这是一个基于Windows ADK生成的WinPE二次开发的Windows PE
-			<LineBreak />
-			本程序为HIN PE提供基础UI界面以供使用
-		</TextBlock>
-		
-		<Button Content="Back" />
-	</StackPanel>
+        <TextBlock>
+            作者：hinayand
+            <LineBreak />
+            这是一个基于Windows ADK生成的WinPE二次开发的Windows PE
+            <LineBreak />
+            本程序为HIN PE提供基础UI界面以供使用
+        </TextBlock>
+        
+        <Button Content="Back" Command="{Binding GoBackCommand}" />
+    </StackPanel>
 </UserControl>
